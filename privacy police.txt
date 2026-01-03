@@ -1,0 +1,21 @@
+KEBIJAKAN PRIVASI
+
+College GPA Calculator adalah aplikasi pendidikan yang dirancang untuk
+membantu mahasiswa menghitung Indeks Prestasi Kumulatif (IPK).
+
+Aplikasi ini tidak mengumpulkan, menyimpan, atau membagikan data pribadi
+pengguna dalam bentuk apa pun. Seluruh proses perhitungan dilakukan
+secara lokal pada perangkat pengguna dan dapat digunakan tanpa koneksi
+internet.
+
+Aplikasi ini tidak memerlukan pendaftaran akun, tidak mengakses data
+sensitif, dan tidak menggunakan layanan pihak ketiga untuk pengumpulan
+data.
+
+Keamanan pengguna menjadi prioritas utama. Karena aplikasi tidak
+mengumpulkan data pengguna, maka tidak ada data yang disimpan atau
+diproses oleh pengembang.
+
+Jika pengguna memiliki pertanyaan terkait kebijakan privasi ini, silakan
+menghubungi pengembang melalui email:
+developer@email.com

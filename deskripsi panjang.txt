@@ -1,0 +1,17 @@
+College GPA Calculator adalah aplikasi pendidikan yang dirancang untuk
+membantu mahasiswa menghitung Indeks Prestasi Kumulatif (IPK) secara
+mudah, cepat, dan akurat.
+
+Aplikasi ini memungkinkan pengguna untuk memasukkan data mata kuliah,
+jumlah SKS, serta nilai yang diperoleh. Sistem akan secara otomatis
+menghitung IPK berdasarkan standar perhitungan akademik perguruan tinggi.
+
+Fitur utama aplikasi:
+- Perhitungan IPK secara otomatis
+- Antarmuka sederhana dan mudah digunakan
+- Dapat digunakan secara offline
+- Cocok untuk mahasiswa perguruan tinggi
+
+College GPA Calculator tidak memerlukan pendaftaran akun dan tidak
+mengumpulkan data pribadi pengguna, sehingga aman dan nyaman digunakan
+untuk kebutuhan akademik sehari-hari.
